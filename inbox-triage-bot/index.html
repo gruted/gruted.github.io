@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inbox Triage Bot — Daily decision briefings</title>
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#05070c; color:#f1f3ff; margin:0; }
+    header { text-align:center; padding:4rem 1.5rem 2rem; }
+    header h1 { font-size:3rem; margin:0 0 1rem; }
+    header p { margin:0 auto; max-width:720px; color:#bac1d9; }
+    .cta { display:inline-block; margin-top:1.5rem; padding:1rem 1.75rem; border-radius:12px; background:#5ee7df; background:linear-gradient(120deg,#a8ff78,#78ffd6); color:#04060a; text-decoration:none; font-weight:600; }
+    section { max-width:960px; margin:0 auto; padding:2rem 1.5rem; }
+    .grid { display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+    .card { padding:1.5rem; border-radius:16px; background:#0b111f; box-shadow:0 25px 60px rgba(8,12,20,0.45); }
+    h2 { margin-top:0; }
+    ul { padding-left:1.25rem; line-height:1.6; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; }
+    .price-card { background:#090e18; border:1px solid #131d2f; border-radius:16px; padding:1.5rem; }
+    .price { font-size:2.5rem; margin:0.5rem 0; }
+    footer { text-align:center; padding:2rem 1rem; color:#7f8aad; font-size:0.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p style="letter-spacing:0.4em; font-size:0.85rem; color:#70ffd1;">FOCUS > INBOX</p>
+    <h1>Inbox Triage Bot</h1>
+    <p>Stop doomscrolling email. Wake up to a single actionable brief that merges Gmail + Calendar + LLM summaries so you know what to tackle first.</p>
+    <a class="cta" href="https://buy.stripe.com/dRmcN5g6e6AkanB9Oiew802">Join the beta list</a>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h2>Email focus</h2>
+        <ul>
+          <li>Classifies urgent / reply / snooze / ignore</li>
+          <li>LLM explanations (metadata only, no full body)</li>
+          <li>Keeps a running “already handled” cache</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Calendar-aware</h2>
+        <ul>
+          <li>Pulls next 48h events from Google Calendar</li>
+          <li>Suggests prep tasks + gives travel buffers</li>
+          <li>Optional multi-account (personal + work)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Privacy first</h2>
+        <ul>
+          <li>Read-only scopes; metadata-only LLM context</li>
+          <li>Runs locally or on your own VPS</li>
+          <li>No third-party SaaS storing your mail</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom:1.5rem;">Pricing preview</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Solo</h3>
+        <p class="price">$19<span style="font-size:1rem; font-weight:400;">/mo</span></p>
+        <ul>
+          <li>1 Gmail + 1 Calendar account</li>
+          <li>Daily triage PDF/Markdown delivered</li>
+          <li>Local CLI + cron templates</li>
+        </ul>
+        <a class="cta" href="https://buy.stripe.com/dRmcN5g6e6AkanB9Oiew802">Reserve seat</a>
+      </div>
+      <div class="price-card">
+        <h3>Operator</h3>
+        <p class="price">$79<span style="font-size:1rem; font-weight:400;">/mo</span></p>
+        <ul>
+          <li>Up to 4 mailboxes + shared summaries</li>
+          <li>LLM-powered suggested replies/tasks</li>
+          <li>Slack/Matrix delivery channel + support</li>
+        </ul>
+        <a class="cta" href="https://buy.stripe.com/8x2eVd2fo1g0brF8Keew803">Book onboarding</a>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:2rem; color:#9fa8c7;">Stripe checkout links + automation hooks go live once the production Google workspace + Stripe key are wired.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Inbox Triage Bot — built by operators drowning in email. Questions? <a style="color:#70ffd1;" href="mailto:gruted.us.com@gmail.com">gruted.us.com@gmail.com</a>
+  </footer>
+</body>
+</html>

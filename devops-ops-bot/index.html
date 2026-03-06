@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevOps Ops Bot — Lightweight host guardrails</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; padding: 0; background: #0a0f1a; color: #f5f7ff; }
+    header { padding: 3rem 1rem; text-align: center; }
+    header h1 { margin-bottom: 0.5rem; }
+    header p { margin: 0 auto; max-width: 640px; color: #b7c0df; }
+    section { max-width: 960px; margin: 0 auto; padding: 2rem 1rem; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card { background: #11182a; border-radius: 12px; padding: 1.5rem; box-shadow: 0 20px 60px rgba(10,15,26,0.35); }
+    h2 { margin-top: 0; }
+    ul { padding-left: 1.25rem; line-height: 1.6; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .price-card { background: #0f1626; border: 1px solid #1f2a44; border-radius: 14px; padding: 1.5rem; }
+    .price { font-size: 2.2rem; font-weight: 600; margin: 0.5rem 0 0; }
+    .cta { display: inline-block; margin-top: 1rem; padding: 0.85rem 1.5rem; border-radius: 999px; background: linear-gradient(135deg,#4dd0ff,#7c5bff); color: #0a0f1a; text-decoration: none; font-weight: 600; }
+    footer { text-align: center; padding: 2rem 1rem; color: #7b86a8; font-size: 0.9rem; }
+    @media (max-width: 640px) { header { padding-top: 2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p style="text-transform: uppercase; letter-spacing: 0.3em; color: #6ad7ff; font-size: 0.8rem;">HYPERLIGHT OPS AUTOPILOT</p>
+    <h1>DevOps Ops Bot</h1>
+    <p>Real host guardrails for solo operators: CPU/memory/disk monitoring, webhook alerts, and auto-restart hooks without deploying a sprawling APM stack.</p>
+    <a class="cta" href="https://buy.stripe.com/7sY28rg6e4sc2V91hMew800">Request access</a>
+  </header>
+
+  <section>
+    <div class="card-grid">
+      <div class="card">
+        <h2>Signals that matter</h2>
+        <ul>
+          <li>CPU, memory, disk, and uptime thresholds (&lt;1s runtime)</li>
+          <li>Docker-friendly &amp; ships as a single Node.js CLI</li>
+          <li>Weekly audit + GitHub bug sweep scripts bundled</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Opinionated recovery</h2>
+        <ul>
+          <li>Webhook alerts (Slack/Discord compatible) with one JSON payload</li>
+          <li>`--restart-cmd` hooks for systemd, pm2, docker, or any shell command</li>
+          <li>Exit codes: <code>0/1/2</code> for ok/warn/crit (cron/CI-ready)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Distribution-ready</h2>
+        <ul>
+          <li>GHCR image + npm CLI + systemd/unit templates</li>
+          <li>OpenClaw node status awareness (heartbeat CLI)</li>
+          <li>Bootstrap scripts for audits, GH bug sweeps, Slack alerts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom: 2rem;">Pricing</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Ops Basic</h3>
+        <p class="price">$10<span style="font-size:1rem; font-weight:400;">/node</span></p>
+        <ul>
+          <li>Heartbeat checks every 5 minutes</li>
+          <li>Webhook alerts + restart hooks</li>
+          <li>Weekly audit + bug report scripts</li>
+        </ul>
+        <a class="cta" href="https://buy.stripe.com/7sY28rg6e4sc2V91hMew800">Join waitlist</a>
+      </div>
+      <div class="price-card">
+        <h3>Ops Bundle</h3>
+        <p class="price">$49<span style="font-size:1rem; font-weight:400;">/mo (up to 10 nodes)</span></p>
+        <ul>
+          <li>Everything in Ops Basic</li>
+          <li>Priority Slack/Matrix support channel</li>
+          <li>Custom runbook templates + alert routing</li>
+        </ul>
+        <a class="cta" href="https://buy.stripe.com/14AfZh6vEaQA0N1e4yew801">Book onboarding</a>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:2rem; color:#9da8c8;">Stripe checkout links arrive once the live key is connected. Until then we onboard manually.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 DevOps Ops Bot. Built by 🚀 solo operators for solo operators. Ping <a href="mailto:gruted.us.com@gmail.com" style="color:#6ad7ff;">gruted.us.com@gmail.com</a> for enterprise or MSP deals.
+  </footer>
+</body>
+</html>
